@@ -1,0 +1,36 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuotesAdmin – Home</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <%- include('partials/navbar') %>
+  <div class="container-main">
+    <h1>Admin Section</h1>
+    <div class="home-grid">
+      <a href="/addAuthor" class="home-card">
+        <div class="icon"><i class="bi bi-person-plus"></i></div>
+        <div class="label">Add an author</div>
+      </a>
+      <a href="/addQuote" class="home-card">
+        <div class="icon"><i class="bi bi-plus-circle"></i></div>
+        <div class="label">Add a quote</div>
+      </a>
+      <a href="/authors" class="home-card">
+        <div class="icon"><i class="bi bi-people"></i></div>
+        <div class="label">All authors</div>
+      </a>
+      <a href="/quotes" class="home-card">
+        <div class="icon"><i class="bi bi-chat-quote"></i></div>
+        <div class="label">All quotes</div>
+      </a>
+    </div>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>

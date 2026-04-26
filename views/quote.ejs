@@ -1,0 +1,27 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+  <meta charset="UTF-8">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>QuotesAdmin – Quotes</title>
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/css/bootstrap.min.css" rel="stylesheet">
+  <link href="https://cdn.jsdelivr.net/npm/bootstrap-icons@1.11.3/font/bootstrap-icons.css" rel="stylesheet">
+  <link href="/css/style.css" rel="stylesheet">
+</head>
+<body>
+  <%- include('partials/navbar') %>
+  <div class="container-main">
+    <h1>All quotes</h1>
+    <% for (let i of quotes) { %>
+      <div class="list-item">
+        <div class="item-text"><i class="bi bi-quote me-2"></i><%= i.quote %></div>
+        <div class="item-actions">
+          <a href="/updateQuote?quoteId=<%= i.quoteId %>" class="btn-edit">Update</a>
+          <a href="/deleteQuote?quoteId=<%= i.quoteId %>" class="btn-delete">Delete</a>
+        </div>
+      </div>
+    <% } %>
+  </div>
+  <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.0/dist/js/bootstrap.bundle.min.js"></script>
+</body>
+</html>
